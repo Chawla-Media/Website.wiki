@@ -1,3 +1,5 @@
+# Business Analysis Page: https://github.com/orgs/Chawla-Media/projects/1/views/1?pane=issue&itemId=18602446
+
 # Business Requirements Specification (BRS)
 
 The Business Requirements Specification (BRS) describes the organization's motivation for the system's development or change, defines processes and policies under which the system is used, and documents the top-level requirements from the stakeholder perspective. The BRS also describes how the organization is pursuing this new business or changing the current industry in order to fit a new business environment.
