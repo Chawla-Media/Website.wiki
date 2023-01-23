@@ -276,17 +276,6 @@ In agile projects, managing the scope is slightly different and is usually done 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # My Business Analysis
+
+To prepare to create the Business Requirements Specification (BRS) I first talked to my sponsor to understand what the current business system is the resources and capabilities of the current business. I first identified the business purpose and major stakeholders. I also learned about the current environment and goals of the company. Lastly, I was able to get access to current enabling technologies including the website and social media accounts used to see more of the current system and perhaps determine a solution space. I also researched similar businesses to see what they have done to find a potential solution option.
