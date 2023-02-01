@@ -1,4 +1,4 @@
-# [Business Analysis Page](https://github.com/orgs/Chawla-Media/projects/1/views/1?pane=issue&itemId=18602446)
+# [Business Analysis Page](https://github.com/Chawla-Media/Website/blob/main/businessanalysis.md)
 
 # Business Requirements Specification (BRS)
 
